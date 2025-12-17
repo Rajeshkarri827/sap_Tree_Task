@@ -1,0 +1,36 @@
+<mvc:View
+    controllerName="naruto.treetask.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <Page id="page" title="Tree ComboBox Task">
+        <VBox id="_IDGenVBox1" width="100%" class="sapUiSmallMargin">
+
+            <!-- ComboBox bound to /flat in the DEFAULT model -->
+            <ComboBox
+                id="cbTree"
+                width="300px"
+                selectionChange="onSelectItem"
+                items="{ /flat }">
+
+                <core:Item id="_IDGenItem"
+                    key="{id}"
+                    text="{label}" />
+            </ComboBox>
+
+            <!-- Details as ObjectListItem, bound to 'selected' named model -->
+            <ObjectListItem
+                id="details"
+                title="{selected>/name}"
+                number="{selected>/price}"
+                intro="Item Details">
+
+                <attributes>
+                    <ObjectAttribute id="_IDGenObjectAttribute" text="{selected>/desc}" />
+                </attributes>
+            </ObjectListItem>
+
+        </VBox>
+    </Page>
+</mvc:View>

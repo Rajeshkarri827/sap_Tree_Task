@@ -1,0 +1,60 @@
+{
+  "trees": [
+    {
+      "name": "Electronics",
+      "children": [
+        {
+          "name": "Mobiles",
+          "children": [
+            { "id": 1, "name": "iPhone 14", "price": "₹80,000", "desc": "Latest Apple phone" },
+            { "id": 2, "name": "Samsung S23", "price": "₹70,000", "desc": "Flagship Samsung phone" }
+          ]
+        },
+        {
+          "name": "Laptops",
+          "children": [
+            { "id": 3, "name": "Dell XPS", "price": "₹1,20,000", "desc": "Premium Dell laptop" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Clothing",
+      "children": [
+        {
+          "name": "Men",
+          "children": [
+            { "id": 4, "name": "Shirt", "price": "₹900", "desc": "Cotton formal shirt" },
+            { "id": 5, "name": "Jeans", "price": "₹1500", "desc": "Slim fit denim jeans" }
+          ]
+        },
+        {
+          "name": "Women",
+          "children": [
+            { "id": 6, "name": "Kurti", "price": "₹800", "desc": "Designer Kurti" }
+          ]
+        }
+      ]
+    },
+    {
+      
+      "name": "Grocery",
+      "children": [
+        {
+          "name": "Vegetables",
+          "children": [
+            { "id": 7, "name": "Tomato", "price": "₹40/kg", "desc": "Fresh tomatoes" },
+            { "id": 8, "name": "Potato", "price": "₹30/kg", "desc": "Organic potatoes" }
+          ]
+        },
+        {
+          "name": "Fruits",
+          "children": [
+            { "id": 9, "name": "Apple", "price": "₹120/kg", "desc": "Kashmiri apples" },
+            { "id": 10, "name": "Banana", "price": "₹50/dozen", "desc": "Fresh bananas" }
+          ]
+        }
+      ]
+    }
+  ]
+}
